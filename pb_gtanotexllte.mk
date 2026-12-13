@@ -20,7 +20,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/base.mk)
 
 # Inherit some common TWRP stuff
-$(call inherit-product, vendor/twrp/config/common.mk)
+$(call inherit-product, vendor/pb/config/common.mk)
 
 PRODUCT_RELEASE_NAME := gtanotexllte
 
@@ -36,7 +36,7 @@ PRODUCT_HOST_PACKAGES += dtbhtoolExynos
 
 # Device identifier. This must come after all inclusions
 PRODUCT_DEVICE := gtanotexllte
-PRODUCT_NAME := twrp_gtanotexllte
+PRODUCT_NAME := pb_gtanotexllte
 PRODUCT_BRAND := samsung
 PRODUCT_MODEL := Samsung Galaxy Tab A 10.1 S-Pen LTE
 PRODUCT_MANUFACTURER := samsung
